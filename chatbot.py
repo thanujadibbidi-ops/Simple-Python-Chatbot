@@ -9,18 +9,17 @@ def welcome_user():
         user_name = input("Please enter your name: ").strip()
 
     print(f"Hello {user_name}! How can I help you?")
+    return user_name
 
 
-welcome_user()
-
-def get_response(user_message):
+def get_response(user_message, user_name):
     user_message = user_message.lower().strip()
 
     if user_message in ["hi", "hello", "hey"] or user_message.startswith(("hi ", "hello ", "hey ")):
-        return "Hello! Nice to meet you."
+        return f"Hello, {user_name}! Nice to meet you."
 
     elif user_message in ["how are you", "how are you doing"]:
-        return "I am fine! Thank you for asking."
+        return f"I am fine, {user_name}! Thank you for asking."
 
     elif user_message in ["what is your name", "your name"]:
         return "I am your Python chatbot."
@@ -28,14 +27,23 @@ def get_response(user_message):
     elif user_message in ["thank you", "thankyou", "thanks"]:
         return "You are welcome!"
 
-    
+    elif user_message in ["what can you do", "your features"]:
+        return "I can greet you, answer simple questions, and chat with you!"
+    elif user_message in ["help", "commands"]:
+        return "You can ask me to greet you, tell you my name, or ask what I can do."
+
+    elif user_message in ["good morning", "good afternoon", "good evening"]:
+        return "Hello! Hope you are having a wonderful day!"
+
+    elif user_message in ["who created you", "who made you"]:
+        return "I was created using Python programming."
 
     else:
-        return "Sorry, I don't understand that message."
+        return "I'm still learning! Could you ask me something else?"
 
 
     
-
+user_name = welcome_user()
 while True:
     message = input("You: ")
 
@@ -47,5 +55,5 @@ while True:
         print("Chatbot: Goodbye!")
         break
 
-    response = get_response(message)
+    response = get_response(message, user_name)
     print("Chatbot:", response)
