@@ -71,7 +71,7 @@ def main():
             print("Chatbot: Please enter a message.")
             continue
 
-        if message.strip().lower() in ["exit", "bye", "goodbye"]:
+        if message.strip().lower() in ["exit", "bye", "goodbye", "good bye"]:
             print(f"Chatbot: Goodbye, {user_name}! Have a great day!")
             break
 

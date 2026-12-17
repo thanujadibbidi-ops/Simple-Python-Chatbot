@@ -1,50 +1,103 @@
 # AI-Based Simple Chatbot Using Python
 
-## Project Overview
-This project is a simple interactive chatbot developed using Python 3. It allows users to communicate through text-based messages and receive predefined responses.
+## 1. Project Overview
 
-The chatbot demonstrates fundamental Python programming concepts, including functions, conditional statements, loops, string handling, and input validation.
+The AI-Based Simple Chatbot is a beginner-level, text-based conversational application developed using Python 3.
 
-## Features
+The chatbot accepts user messages, identifies supported inputs, and provides appropriate predefined responses. It supports continuous conversation until the user chooses to exit.
+
+This project demonstrates fundamental Python programming concepts and the basic working principles of conversational systems.
+
+## 2. Project Objectives
+
+- Understand the structure and workflow of a text-based chatbot.
+- Apply Python variables, functions, and input/output operations.
+- Use conditional statements to select appropriate responses.
+- Implement loops for continuous conversation.
+- Handle blank and unsupported user inputs.
+- Practice testing and version control using Git and GitHub.
+
+## 3. Key Features
+
 - Personalized welcome message.
 - User name input and validation.
-- Greeting recognition.
+- Recognition of different greetings.
 - Predefined responses to common questions.
 - Case-insensitive message handling.
-- Empty message handling.
-- Unknown message handling.
-- Continuous conversation.
-- Exit commands such as `bye`, `goodbye`, and `exit`.
+- Empty message validation.
+- Graceful handling of unsupported questions.
+- Continuous conversation using a while loop.
+- Multiple exit commands such as `exit`, `bye`, and `goodbye`.
+- Personalized goodbye message.
 
-## Technologies Used
-- Python 3
-- Visual Studio Code
+## 4. Technologies Used
 
-## Project Structure
+- Programming Language: Python 3
+- Development Environment: Visual Studio Code
+- Version Control: Git
+- Repository Hosting: GitHub
+
+### Python Concepts Used
+
+- Variables and data types
+- Input and output operations
+- Functions
+- Conditional statements (`if`, `elif`, `else`)
+- While loops
+- Lists
+- String methods (`lower()`, `strip()`)
+- Return statements
+
+## 5. Project Structure
+
 ```text
 Simple-Python-Chatbot/
-│
-├── chatbot.py
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── venv/
+|
+|-- chatbot.py
+|-- README.md
+|-- requirements.txt
+|-- .gitignore
+|-- screenshots/
+    |-- output.png
 ```
 
-## How to Run the Project
+## 6. Development Environment Setup
 
-1. Clone or download this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open the terminal.
-4. Run the following command:
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/thanujadibbidi-ops/Simple-Python-Chatbot.git
+```
+
+### Step 2: Open the Project Folder
+
+```bash
+cd Simple-Python-Chatbot
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+venv\Scripts\Activate.ps1
+```
+
+### Step 5: Run the Chatbot
 
 ```bash
 python chatbot.py
 ```
 
-5. Enter your name and start chatting.
+No third-party Python packages are required for the original chatbot implementation.
 
-## Sample Conversation
+## 7. Sample Execution Output
 
 ```text
 Welcome to AI Chatbot!
@@ -52,34 +105,50 @@ Please enter your name: Thanu
 Hello Thanu! How can I help you?
 
 You: hello
-Chatbot: Hello! Nice to meet you.
+Chatbot: Hello, Thanu! Nice to meet you.
 
 You: how are you
-Chatbot: I am fine! Thank you for asking.
+Chatbot: I am fine, Thanu! Thank you for asking.
 
-You: thanks
+You: thank you
 Chatbot: You are welcome!
 
 You: goodbye
-Chatbot: Goodbye!
+Chatbot: Goodbye, Thanu! Have a great day!
 ```
 
-## Learning Outcomes
-- Understanding Python functions.
-- Using if-elif-else conditions.
-- Implementing while loops.
-- Handling user inputs.
-- Working with Python string methods.
-- Managing invalid and empty inputs.
+## 8. Screenshots
 
-## Future Enhancements
+Screenshots of successful chatbot execution are included in the `screenshots` folder.
+
+## 9. Learning Outcomes
+
+- Understanding Python functions and program structure.
+- Applying conditional statements.
+- Implementing continuous conversation using loops.
+- Handling different user inputs.
+- Using string methods for input processing.
+- Testing valid, blank, and unsupported inputs.
+- Managing a project using Git and GitHub.
+
+## 10. Future Enhancements
+
 - Integrate an AI API for more intelligent responses.
-- Add a graphical user interface.
-- Expand the chatbot's knowledge base.
-- Implement natural language processing.
+- Develop a graphical user interface.
+- Expand the chatbot's response capabilities.
+- Explore natural language processing.
 
-## Author
-Thanuja Dibbidi
+## 11. GitHub Repository
 
-## Project Status
-Currently under development.
+**Repository:** Simple-Python-Chatbot
+
+**GitHub URL:**  
+https://github.com/thanujadibbidi-ops/Simple-Python-Chatbot
+
+## 12. Author
+
+**Thanuja Dibbidi**
+
+## 13. Project Status
+
+Completed - Beginner-level Python chatbot implementation.
