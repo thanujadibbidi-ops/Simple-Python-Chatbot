@@ -59,6 +59,8 @@ Simple-Python-Chatbot/
 |-- .gitignore
 |-- screenshots/
     |-- output.png
+    |-- input_testing.png
+    |-- name_validation.png
 ```
 
 ## 6. Development Environment Setup
@@ -117,9 +119,15 @@ You: goodbye
 Chatbot: Goodbye, Thanu! Have a great day!
 ```
 
+
+
 ## 8. Screenshots
 
-Screenshots of successful chatbot execution are included in the `screenshots` folder.
+The following screenshots demonstrate the chatbot's execution and input validation:
+
+- `output.png` – Normal chatbot conversation.
+- `input_testing.png` – Blank and unsupported input handling.
+- `name_validation.png` – Empty-name validation and exit command.
 
 ## 9. Learning Outcomes
 
