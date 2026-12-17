@@ -39,8 +39,8 @@ def get_response(user_message, user_name):
         return "I was created using Python programming."
 
     else:
-        return "I'm still learning! Could you ask me something else?"
-
+     return f"I'm sorry, {user_name}. I didn't quite understand that. Could you please rephrase your question?"
+       
 
     
 user_name = welcome_user()
