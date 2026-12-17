@@ -52,8 +52,9 @@ while True:
         continue
 
     if message.strip().lower() in ["exit", "bye", "goodbye"]:
-        print("Chatbot: Goodbye!")
-        break
+         print(f"Chatbot: Goodbye, {user_name}! Have a great day!")
+         break
+        
 
     response = get_response(message, user_name)
     print("Chatbot:", response)
